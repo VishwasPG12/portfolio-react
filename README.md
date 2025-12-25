@@ -1,16 +1,38 @@
-# React + Vite
+# Vishwas P G - Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This is my personal portfolio built in **React.js** with **Tailwind CSS**, showcasing my projects, skills, and contact information. It features a modern, responsive design with a **dark/light mode toggle**, dynamic local time display, and smooth transitions.
 
-Currently, two official plugins are available:
+## Features
+- **Responsive UI**: Works seamlessly on desktop and mobile.
+- **Dark/Light Mode**: Toggle between dark and light themes with smooth transitions.
+- **Dynamic Local Time**: Shows real-time IST clock.
+- **Profile Section**: Includes profile image, name, role, and a brief introduction.
+- **About Me**: Short bio highlighting my background, passion, and goals.
+- **Tech Stack**: Lists programming languages, web technologies, databases, and tools I use.
+- **Projects**: Displays key projects with title, description, tech stack, and GitHub links. Odd number of projects center the last card automatically.
+- **Contact Section**: Email, phone number, and location with clickable mailto and tel links.
+- **Social Links**: GitHub, LinkedIn, personal website, and resume download.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Projects
+- **Expense Tracker**: MERN-based expense tracking app with secure CRUD operations.
+- **Resume Ranker**: AI tool for resume-job description similarity scoring.
+- **SecureQRFileShare**: AES-256 encrypted file sharing with offline key exchange.
+- **Link Me**: Android app to centralize websites and social links.
+- **EduRural**: Offline AI learning app for rural students.
 
-## React Compiler
+## Tech Stack
+- **Programming**: Python, Java, C
+- **Web**: HTML, CSS, JavaScript, React.js, Flask
+- **Databases**: SQLite, MySQL
+- **Tools**: VS Code, Git/GitHub, Android Studio, Figma, Canva
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Deployment
+The portfolio is deployed on **Vercel**: [vishwaspg.vercel.app](https://vishwaspg.vercel.app)
 
-## Expanding the ESLint configuration
+## Contact
+- **Email**: [pgvishwas21@gmail.com](mailto:pgvishwas21@gmail.com)
+- **Phone**: [+91 96330 91802](tel:+919633091802)
+- **Location**: India
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+This portfolio demonstrates my web development skills, design sense, and ability to create clean, functional, and interactive web applications.
