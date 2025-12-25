@@ -26,7 +26,7 @@ export default function App() {
 
       {/* ================= FIXED HEADER ================= */}
       <header className={`${darkMode ? "bg-black/80 border-gray-800" : "bg-white/80 border-gray-300"} fixed top-0 left-0 right-0 z-50 backdrop-blur border-b transition-colors duration-500`}>
-        <div className="max-w-6xl mx-auto flex items-center justify-between px-6 py-4">
+        <div className="max-w-8xl mx-auto flex items-center justify-between px-6 py-4">
 
           {/* Time (Left) */}
           <div>
@@ -48,8 +48,8 @@ export default function App() {
           <div className="flex gap-4 items-center">
             <SocialIcon icon={<Github size={18} />} link="https://github.com/VishwasPG12" darkMode={darkMode} />
             <SocialIcon icon={<Linkedin size={18} />} link="https://linkedin.com/in/vishwas-p-g-36749925a" darkMode={darkMode} />
-            <SocialIcon icon={<Globe size={18} />} link="#" darkMode={darkMode} />
-            <SocialIcon icon={<Download size={18} />} link="#" darkMode={darkMode} />
+            <SocialIcon icon={<Globe size={18} />} link="vishwaspg.vercel.app" darkMode={darkMode} />
+            <SocialIcon icon={<Download size={18} />} link="/vishwas_resume.pdf" darkMode={darkMode} />
 
             {/* Theme Toggle */}
             <button onClick={toggleTheme} className={`p-3 border rounded-full transition-all duration-300 ${darkMode ? "border-gray-800 text-gray-500 hover:border-purple-400 hover:text-purple-400 hover:bg-purple-500/10" : "border-gray-300 text-gray-700 hover:border-purple-600 hover:text-purple-600 hover:bg-purple-200/20"}`}>
@@ -61,7 +61,7 @@ export default function App() {
 
       {/* ================= MAIN CONTENT ================= */}
       <main className="pt-32 px-6 transition-colors duration-500">
-        <div className="max-w-4xl mx-auto space-y-14">
+        <div className="max-w-7xl mx-auto space-y-14">
 
           {/* PROFILE + NAME */}
           <section className="flex flex-col items-center text-center space-y-6">
@@ -69,7 +69,7 @@ export default function App() {
             {/* Profile Image */}
             <div className="relative group">
               <div className="absolute -inset-1 bg-gradient-to-r from-purple-500/40 to-purple-700/40 rounded-full blur opacity-2000"></div>
-              <div className="relative w-40 h-40 rounded-full overflow-hidden border border-gray-40">
+              <div className="relative w-50 h-50 rounded-full overflow-hidden border border-gray-40">
                 <img
                   src="/profile2.png"
                   alt="Profile"
@@ -105,124 +105,173 @@ export default function App() {
           <section className="space-y-10">
 
             {/* About */}
-            <div className="space-y-4">
+            <div className="space-y-4 text-center mx-auto">
               <h2 className="text-purple-400 text-sm font-bold uppercase tracking-wider">
                 About Me
               </h2>
-              <p className={`${darkMode ? "text-gray-400" : "text-gray-600"} text-sm leading-relaxed`}>
-              I'm a Computer Science student at{" "}
-              <span className={`${darkMode ? "text-gray-200" : "text-gray-800"}`}>{profile.college}</span>, passionate about building efficient and user-friendly web applications. I thrive on exploring modern technologies, tackling complex challenges, and delivering solutions that are both practical and elegant.
+
+              <p
+                className={`${darkMode ? "text-gray-400" : "text-gray-600"} text-sm leading-relaxed`}
+              >
+                I'm a Computer Science student at{" "}
+                <span className={`${darkMode ? "text-gray-200" : "text-gray-800"}`}>
+                  {profile.college}
+                </span>
+                , passionate about building efficient and user-friendly web applications. I thrive on exploring modern technologies, tackling complex challenges, and delivering solutions that are both practical and elegant.
               </p>
             </div>
 
+
             {/* Skills */}
-            <div className="space-y-6">
+            {/* Skills */}
+            <div className="space-y-6 text-center">
               <h2 className="text-purple-400 text-sm font-bold uppercase tracking-wider">
                 My Tech Stack
               </h2>
 
-              <div className={`${darkMode ? "text-gray-400" : "text-gray-700"} space-y-4 text-sm`}>
-
+              <div
+                className={`${darkMode ? "text-gray-400" : "text-gray-700"} space-y-4 text-sm`}
+              >
                 {/* Programming */}
                 <div>
-                  <p className={`${darkMode ? "text-gray-300" : "text-gray-600"} font-medium mb-1`}>Programming</p>
+                  <p className={`${darkMode ? "text-gray-300" : "text-gray-600"} font-medium mb-1`}>
+                    Programming
+                  </p>
                   <p>Python, Java, C</p>
                 </div>
 
                 {/* Web Technologies */}
                 <div>
-                  <p className={`${darkMode ? "text-gray-300" : "text-gray-600"} font-medium mb-1`}>Web Technologies</p>
+                  <p className={`${darkMode ? "text-gray-300" : "text-gray-600"} font-medium mb-1`}>
+                    Web Technologies
+                  </p>
                   <p>HTML, CSS, JavaScript, React.js, Flask</p>
                 </div>
 
                 {/* Databases */}
                 <div>
-                  <p className={`${darkMode ? "text-gray-300" : "text-gray-600"} font-medium mb-1`}>Databases</p>
+                  <p className={`${darkMode ? "text-gray-300" : "text-gray-600"} font-medium mb-1`}>
+                    Databases
+                  </p>
                   <p>SQLite, MySQL</p>
                 </div>
 
                 {/* Tools */}
                 <div>
-                  <p className={`${darkMode ? "text-gray-300" : "text-gray-600"} font-medium mb-1`}>Tools</p>
+                  <p className={`${darkMode ? "text-gray-300" : "text-gray-600"} font-medium mb-1`}>
+                    Tools
+                  </p>
                   <p>VS Code, Git/GitHub, Android Studio, Figma, Canva</p>
                 </div>
-
               </div>
             </div>
+
           </section>
 
           {/* ================= PROJECTS ================= */}
-<section className="space-y-10">
+          <section className="space-y-10">
 
-  {/* Heading — aligned with Tech Stack & Contact */}
-  <h2 className="text-purple-400 text-sm font-bold uppercase tracking-wider">
-    Projects
-  </h2>
+            {/* Heading — aligned with Tech Stack & Contact */}
+            <h2 className="text-purple-400 text-sm font-bold uppercase tracking-wider text-center">
+            Projects
+            </h2>
 
-  {/* Grid — SAME width as everything else */}
-  <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+            {/* Grid — SAME width as everything else */}
+            {/* The container handles the outer gaps on the left and right */}
+          <div className="max-w-6xl mx-auto px-4"> 
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-12">
+              {[
+                {
+                  title: "Expense Tracker",
+                  tags: ["React", "Node.js", "Express", "MongoDB", "Vercel", "Render"],
+                  description: "MERN-based expense tracking app with secure CRUD operations.",
+                  codeLink: "https://github.com/VishwasPG12/expense-tracker",
+                },
+                {
+                  title: "Resume Ranker",
+                  tags: ["Python", "Streamlit", "scikit-learn"],
+                  description: "AI tool for resume–job description similarity scoring.",
+                  codeLink: "https://github.com/VishwasPG12/Resume_Ranker",
+                },
+                {
+                  title: "SecureQRFileShare",
+                  tags: ["Python", "Streamlit", "PyCryptodome", "QR Code"],
+                  description: "AES-256 encrypted file sharing with offline key exchange.",
+                  codeLink: "https://github.com/VishwasPG12/SecureQRFileShare",
+                },
+                {
+                  title: "Link Me",
+                  tags: ["Android Studio", "Java"],
+                  description: "Android app to centralize websites and social links.",
+                  codeLink: "#",
+                },
+                {
+                  title: "EduRural",
+                  tags: ["Android Studio", "TensorFlow Lite", "SQLite"],
+                  description: "Offline AI learning app for rural students.",
+                  codeLink: "https://github.com/VishwasPG12/EduRural",
+                },
+              ].map((project, index, arr) => {
+                const isLastOddItem = arr.length % 2 !== 0 && index === arr.length - 1;
 
-    <ProjectCard
-      darkMode={darkMode}
-      title="Expense Tracker"
-      tags={["React", "Node.js", "Express", "MongoDB", "Vercel", "Render"]}
-      description="MERN-based expense tracking app with secure CRUD operations."
-      codeLink="https://github.com/VishwasPG12/expense-tracker"
-    />
-
-    <ProjectCard
-      darkMode={darkMode}
-      title="Resume Ranker"
-      tags={["Python", "Streamlit", "scikit-learn"]}
-      description="AI tool for resume–job description similarity scoring."
-      codeLink="https://github.com/VishwasPG12/Resume_Ranker"
-    />
-
-    <ProjectCard
-      darkMode={darkMode}
-      title="SecureQRFileShare"
-      tags={["Python", "Streamlit", "PyCryptodome", "QR Code"]}
-      description="AES-256 encrypted file sharing with offline key exchange."
-      codeLink="https://github.com/VishwasPG12/SecureQRFileShare"
-    />
-
-    <ProjectCard
-      darkMode={darkMode}
-      title="Link Me"
-      tags={["Android Studio", "Java"]}
-      description="Android app to centralize websites and social links."
-      codeLink="#"
-    />
-
-    <ProjectCard
-      darkMode={darkMode}
-      title="EduRural"
-      tags={["Android Studio", "TensorFlow Lite", "SQLite"]}
-      description="Offline AI learning app for rural students."
-      codeLink="https://github.com/VishwasPG12/EduRural"
-    />
-
-  </div>
-</section>
+                return (
+                  <div
+                    key={project.title}
+                    className={`
+                      flex w-full 
+                      ${isLastOddItem ? "md:col-span-2 justify-center" : "justify-center"}
+                    `}
+                  >
+                    {/* Removing 'md:max-w-[500px]' from the inner div ensures all cards 
+                      stretch to the exact same width in the grid, fixing the spacing gap.
+                    */}
+                    <div className="w-full max-w-xl">
+                      <ProjectCard darkMode={darkMode} {...project} />
+                    </div>
+                  </div>
+                );
+              })}
+            </div>
+            </div>
+            </section>
 {/* ================= PROJECTS END ================= */}
 
 
-          <section className="space-y-3 pb-10">
+          <section className="space-y-3 pb-10 text-center">
   <h2 className="text-purple-400 text-sm font-bold uppercase tracking-wider">
     Contact
   </h2>
 
-  <a
-    href={`mailto:${profile.email}?subject=Portfolio%20Inquiry&body=Hi%20Vishwas,%0A%0AI%20came%20across%20your%20portfolio...`}
-    className={`block ${darkMode ? "text-gray-300 hover:text-purple-400" : "text-gray-700 hover:text-purple-600"} text-sm transition`}
-  >
-    {profile.email}
-  </a>
+  {/* Email */}
+  <div>
+    <a
+      href={`mailto:${profile.email}?subject=Portfolio%20Inquiry&body=Hi%20Vishwas,%0A%0AI%20came%20across%20your%20portfolio...`}
+      className={`${darkMode
+        ? "text-gray-300 hover:text-purple-400"
+        : "text-gray-700 hover:text-purple-600"} text-sm transition`}
+    >
+      {profile.email}
+    </a>
+  </div>
 
+  {/* Phone */}
+  <div>
+    <a
+      href="tel:+919633091802"
+      className={`${darkMode
+        ? "text-gray-300 hover:text-purple-400"
+        : "text-gray-700 hover:text-purple-600"} text-sm transition`}
+    >
+      +91 96330 91802
+    </a>
+  </div>
+
+  {/* Location */}
   <p className={`${darkMode ? "text-gray-300" : "text-gray-700"} text-sm`}>
     {profile.location}
   </p>
 </section>
+
 
 
         </div>
