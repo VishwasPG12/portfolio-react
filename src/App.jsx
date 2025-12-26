@@ -243,7 +243,7 @@ export default function App() {
             </section>
 
 
-          <section className="space-y-3 pb-10 text-center">
+          <section className="space-y-3 pb-0 text-center">
 
             <h2 className="text-purple-400 text-sm font-bold uppercase tracking-wider">
               Contact
@@ -284,6 +284,18 @@ export default function App() {
 
 
         </div>
+
+        <footer className="mt-10 pb-13 text-center transition-colors duration-500">
+          <p
+            className={`text-xs ${
+              darkMode ? "text-gray-500" : "text-gray-600"
+            }`}
+          >
+            © 2025. Vishwas P G. All rights reserved.
+          </p>
+        </footer>
+
+
       </main>
     </div>
   );
