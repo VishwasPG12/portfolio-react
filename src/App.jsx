@@ -217,7 +217,7 @@ export default function App() {
                     {
                       title: "EduRural",
                       tags: ["Android Studio", "TensorFlow Lite", "SQLite"],
-                      description: "Offline AI learning app for rural students.",
+                      description: "Offline first learning app for rural students.",
                       codeLink: "https://github.com/VishwasPG12/EduRural",
                     },
                   ].map((project, index, arr) => {
@@ -301,10 +301,10 @@ export default function App() {
   );
 }
 
-function ProjectCard({ title, tags, description, codeLink, darkMode }) {
+function ProjectCard({ title, description, codeLink, darkMode }) {
   return (
     <div
-      className={`rounded-2xl p-6 flex flex-col justify-between border transition-all duration-300
+      className={`rounded-2xl p-6 flex flex-col justify-between border transition-all duration-300 h-full
       ${
         darkMode
           ? "bg-black/40 border-gray-800 hover:border-purple-500/40"
@@ -320,47 +320,29 @@ function ProjectCard({ title, tags, description, codeLink, darkMode }) {
         </h3>
 
         <p
-          className={`text-sm mb-5
+          className={`text-sm mb-6
           ${darkMode ? "text-gray-400" : "text-gray-600"}`}
         >
           {description}
         </p>
-
-        <div className="flex flex-wrap gap-2 mb-6">
-          {tags.map(tag => (
-            <span
-              key={tag}
-              className={`text-[11px] px-3 py-1 rounded-md border
-              ${
-                darkMode
-                  ? "bg-gray-900 text-gray-300 border-gray-700"
-                  : "bg-gray-100 text-gray-700 border-gray-300"
-              }`}
-            >
-              {tag}
-            </span>
-          ))}
-        </div>
       </div>
 
       <a
-  href={codeLink}
-  target="_blank"
-  rel="noreferrer"
-  className={`w-fit inline-flex items-center gap-2 px-4 py-2 rounded-lg text-sm transition
-  ${
-    darkMode
-      ? "bg-gray-900 text-white hover:bg-gray-800"
-      : "bg-gray-200 text-gray-900 hover:bg-gray-300"
-  }`}
->
-  <Github size={14} /> Code
-</a>
-
+        href={codeLink}
+        target="_blank"
+        rel="noreferrer"
+        className={`w-fit inline-flex items-center gap-2 px-4 py-2 rounded-lg text-sm transition
+        ${
+          darkMode
+            ? "bg-gray-900 text-white hover:bg-gray-800"
+            : "bg-gray-200 text-gray-900 hover:bg-gray-300"
+        }`}
+      >
+        <Github size={14} /> Code
+      </a>
     </div>
   );
 }
-
 
 
 
