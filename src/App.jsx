@@ -53,7 +53,7 @@ export default function App() {
 
             <SocialIcon icon={<Github size={18} />} link="https://github.com/VishwasPG12" darkMode={darkMode} />
             <SocialIcon icon={<Linkedin size={18} />} link="https://linkedin.com/in/vishwas-p-g-36749925a" darkMode={darkMode} />
-            <SocialIcon icon={<Globe size={18} />} link="vishwaspg.vercel.app" darkMode={darkMode} />
+            <SocialIcon icon={<Globe size={18} />} link="https://vishwaspg.vercel.app" darkMode={darkMode} />
             <SocialIcon icon={<Download size={18} />} link="/vishwas_resume.pdf" darkMode={darkMode} />
 
             
