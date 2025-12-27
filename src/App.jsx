@@ -199,7 +199,7 @@ export default function App() {
                     {
                       title: "Resume Ranker",
                       tags: ["Python", "Streamlit", "scikit-learn"],
-                      description: "An AI-powered screening tool built with Python, Streamlit, and scikit-learn. It uses TF-IDF vectorization to rank resumes against job descriptions and provides improvement feedback.",
+                      description: "An AI-powered screening tool built with Python, Streamlit, and scikit-learn. It uses TF-IDF vectorization to rank resumes against job descriptions.",
                       codeLink: "https://github.com/VishwasPG12/Resume_Ranker",
                     },
                     {
@@ -211,13 +211,13 @@ export default function App() {
                     {
                       title: "Link Me",
                       tags: ["Android Studio", "Java"],
-                      description: "A streamlined Android application developed in Java and Android Studio designed to centralize social links and websites with a focus on advanced layout navigation.",
+                      description: "A streamlined Android application developed in Java and Android Studio designed to centralize social links and websites with a focus on clean layout navigation.",
                       codeLink: "#",
                     },
                     {
                       title: "EduRural",
-                      tags: ["Android Studio", "TensorFlow Lite", "SQLite"],
-                      description: "An offline-first Android learning app using TensorFlow Lite and SQLite. It provides rural students access to an offline chatbot trained on NCERT curriculum data.",
+                      tags: ["Android Studio", "Supabase", "SQLite"],
+                      description: "A low-latency Android learning app developed using Java and Android Studio, integrated with Supabase and SQLite. The app enables rural students to access study materials and an NCERT-trained chatbot, even in low-internet conditions.",
                       codeLink: "https://github.com/VishwasPG12/EduRural",
                     },
                   ].map((project, index, arr) => {
