@@ -193,31 +193,31 @@ export default function App() {
                     {
                       title: "Expense Tracker",
                       tags: ["React", "Node.js", "Express", "MongoDB", "Vercel", "Render"],
-                      description: "MERN-based expense tracking app with secure CRUD operations.",
+                      description: "A full-stack MERN (MongoDB, Express, React, Node.js) application featuring secure CRUD operations, automated expenditure calculations, and a responsive UI deployed on Vercel and Render.",
                       codeLink: "https://github.com/VishwasPG12/expense-tracker",
                     },
                     {
                       title: "Resume Ranker",
                       tags: ["Python", "Streamlit", "scikit-learn"],
-                      description: "AI tool for resume–job description similarity scoring.",
+                      description: "An AI-powered screening tool built with Python, Streamlit, and scikit-learn. It uses TF-IDF vectorization to rank resumes against job descriptions and provides improvement feedback.",
                       codeLink: "https://github.com/VishwasPG12/Resume_Ranker",
                     },
                     {
                       title: "SecureQRFileShare",
                       tags: ["Python", "Streamlit", "PyCryptodome", "QR Code"],
-                      description: "AES-256 encrypted file sharing with offline key exchange.",
+                      description: "A cybersecurity tool built with Python, Streamlit, and PyCryptodome. It implements AES-256 encryption and a unique offline QR-based key exchange for high-security file transfers.",
                       codeLink: "https://github.com/VishwasPG12/SecureQRFileShare",
                     },
                     {
                       title: "Link Me",
                       tags: ["Android Studio", "Java"],
-                      description: "Android app to centralize websites and social links.",
+                      description: "A streamlined Android application developed in Java and Android Studio designed to centralize social links and websites with a focus on advanced layout navigation.",
                       codeLink: "#",
                     },
                     {
                       title: "EduRural",
                       tags: ["Android Studio", "TensorFlow Lite", "SQLite"],
-                      description: "Offline first learning app for rural students.",
+                      description: "An offline-first Android learning app using TensorFlow Lite and SQLite. It provides rural students access to an offline chatbot trained on NCERT curriculum data.",
                       codeLink: "https://github.com/VishwasPG12/EduRural",
                     },
                   ].map((project, index, arr) => {
