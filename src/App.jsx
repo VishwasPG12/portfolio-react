@@ -291,7 +291,7 @@ export default function App() {
               darkMode ? "text-gray-500" : "text-gray-600"
             }`}
           >
-            © 2025. Vishwas P G. All rights reserved.
+            &copy; {new Date().getFullYear()}. Vishwas P G. All rights reserved.
           </p>
         </footer>
 
