@@ -3,7 +3,7 @@ import { Github, Linkedin, Globe, Download, Sun, Moon } from "lucide-react";
 
 export default function App() {
   const [time, setTime] = useState(new Date());
-  const [darkMode, setDarkMode] = useState(true); 
+  const [darkMode, setDarkMode] = useState(true);
 
   useEffect(() => {
     const timer = setInterval(() => setTime(new Date()), 1000);
@@ -18,17 +18,17 @@ export default function App() {
     location: "India",
   };
 
-  
+
   const toggleTheme = () => setDarkMode(!darkMode);
 
   return (
     <div className={`${darkMode ? "bg-black text-gray-400" : "bg-white text-gray-800"} min-h-screen font-sans transition-colors duration-500`}>
 
-      
+
       <header className={`${darkMode ? "bg-black/80 border-gray-800" : "bg-white/80 border-gray-300"} fixed top-0 left-0 right-0 z-50 backdrop-blur border-b transition-colors duration-500`}>
         <div className="max-w-8xl mx-auto flex items-center justify-between px-6 py-4">
 
-          
+
           <div>
 
             <p className={`${darkMode ? "text-purple-400" : "text-purple-600"} text-xs font-bold uppercase tracking-wider`}>
@@ -48,7 +48,7 @@ export default function App() {
           </div>
 
 
-          
+
           <div className="flex gap-4 items-center">
 
             <SocialIcon icon={<Github size={18} />} link="https://github.com/VishwasPG12" darkMode={darkMode} />
@@ -56,7 +56,7 @@ export default function App() {
             <SocialIcon icon={<Globe size={18} />} link="#" darkMode={darkMode} />
             <SocialIcon icon={<Download size={18} />} link="/vishwas_resume.pdf" darkMode={darkMode} />
 
-            
+
             <button onClick={toggleTheme} className={`p-3 border rounded-full transition-all duration-300 ${darkMode ? "border-gray-800 text-gray-500 hover:border-purple-400 hover:text-purple-400 hover:bg-purple-500/10" : "border-gray-300 text-gray-700 hover:border-purple-600 hover:text-purple-600 hover:bg-purple-200/20"}`}>
               {darkMode ? <Sun size={18} /> : <Moon size={18} />}
             </button>
@@ -68,16 +68,16 @@ export default function App() {
         </div>
       </header>
 
-      
+
       <main className="pt-32 px-6 transition-colors duration-500">
 
 
         <div className="max-w-7xl mx-auto space-y-14">
 
-          
+
           <section className="flex flex-col items-center text-center space-y-6">
 
-            
+
             <div className="relative group">
               <div className="absolute -inset-1 bg-gradient-to-r from-purple-500/40 to-purple-700/40 rounded-full blur opacity-2000"></div>
               <div className="relative w-50 h-50 rounded-full overflow-hidden border border-gray-40">
@@ -89,7 +89,7 @@ export default function App() {
               </div>
             </div>
 
-            
+
             <div className="space-y-3">
               <span className={`${darkMode ? "text-gray-600" : "text-gray-500"} text-xs uppercase tracking-widest`}>
                 Welcome
@@ -113,10 +113,10 @@ export default function App() {
 
           </section>
 
-          
+
           <section className="space-y-10">
 
-            
+
             <div className="space-y-4 text-center mx-auto">
               <h2 className="text-purple-400 text-sm font-bold uppercase tracking-wider">
                 About Me
@@ -133,7 +133,7 @@ export default function App() {
               </p>
             </div>
 
-            
+
             <div className="space-y-6 text-center">
               <h2 className="text-purple-400 text-sm font-bold uppercase tracking-wider">
                 My Tech Stack
@@ -142,7 +142,7 @@ export default function App() {
               <div
                 className={`${darkMode ? "text-gray-400" : "text-gray-700"} space-y-4 text-sm`}
               >
-                
+
                 <div>
                   <p className={`${darkMode ? "text-gray-300" : "text-gray-600"} font-medium mb-1`}>
                     Programming
@@ -150,7 +150,7 @@ export default function App() {
                   <p>Python, Java, C</p>
                 </div>
 
-                
+
                 <div>
                   <p className={`${darkMode ? "text-gray-300" : "text-gray-600"} font-medium mb-1`}>
                     Web Technologies
@@ -158,7 +158,7 @@ export default function App() {
                   <p>HTML, CSS, JavaScript, React.js, Flask</p>
                 </div>
 
-                
+
                 <div>
                   <p className={`${darkMode ? "text-gray-300" : "text-gray-600"} font-medium mb-1`}>
                     Databases
@@ -166,7 +166,7 @@ export default function App() {
                   <p>SQLite, MySQL</p>
                 </div>
 
-                
+
                 <div>
                   <p className={`${darkMode ? "text-gray-300" : "text-gray-600"} font-medium mb-1`}>
                     Tools
@@ -178,69 +178,68 @@ export default function App() {
 
           </section>
 
-          
+
           <section className="space-y-10">
 
-              
-              <h2 className="text-purple-400 text-sm font-bold uppercase tracking-wider text-center">
+
+            <h2 className="text-purple-400 text-sm font-bold uppercase tracking-wider text-center">
               Projects
-              </h2>
-              
-              
-              <div className="max-w-6xl mx-auto px-4"> 
-                <div className="grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-12">
-                  {[
-                    {
-                      title: "Expense Tracker",
-                      tags: ["React", "Node.js", "Express", "MongoDB", "Vercel", "Render"],
-                      description: "A full-stack MERN (MongoDB, Express, React, Node.js) application featuring secure CRUD operations, automated expenditure calculations, and a responsive UI deployed on Vercel and Render.",
-                      codeLink: "https://github.com/VishwasPG12/expense-tracker",
-                    },
-                    {
-                      title: "Resume Ranker",
-                      tags: ["Python", "Streamlit", "scikit-learn"],
-                      description: "An AI-powered screening tool built with Python, Streamlit, and scikit-learn. It uses TF-IDF vectorization to rank resumes against job descriptions.",
-                      codeLink: "https://github.com/VishwasPG12/Resume_Ranker",
-                    },
-                    {
-                      title: "SecureQRFileShare",
-                      tags: ["Python", "Streamlit", "PyCryptodome", "QR Code"],
-                      description: "A cybersecurity tool built with Python, Streamlit, and PyCryptodome. It implements AES-256 encryption and a unique offline QR-based key exchange for high-security file transfers.",
-                      codeLink: "https://github.com/VishwasPG12/SecureQRFileShare",
-                    },
-                    {
-                      title: "Link Me",
-                      tags: ["Android Studio", "Java"],
-                      description: "A streamlined Android application developed in Java and Android Studio designed to centralize social links and websites with a focus on clean layout navigation.",
-                      codeLink: "#",
-                    },
-                    {
-                      title: "EduRural",
-                      tags: ["Android Studio", "Supabase", "SQLite"],
-                      description: "A low-latency Android learning app developed using Java and Android Studio, integrated with Supabase and SQLite. The app enables rural students to access study materials and an NCERT-trained chatbot, even in low-internet conditions.",
-                      codeLink: "https://github.com/VishwasPG12/EduRural",
-                    },
-                  ].map((project, index, arr) => {
-                    const isLastOddItem = arr.length % 2 !== 0 && index === arr.length - 1;
+            </h2>
 
-                    return (
-                      <div
-                        key={project.title}
-                        className={`
-                          flex w-full 
-                          ${isLastOddItem ? "md:col-span-2 justify-center" : "justify-center"}
-                        `}
-                      >
 
-                        <div className="w-full max-w-xl">
-                          <ProjectCard darkMode={darkMode} {...project} />
-                        </div>
+            <div className="max-w-6xl mx-auto px-4">
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-12">
+                {[
+                  {
+                    title: "Lumen – Knowledge Vault",
+                    tags: ["React", "Node.js", "Groq AI", "MongoDB", "Tailwind CSS"],
+                    description: "An AI-driven 'second brain' that automates web link archiving and information distillation using the Llama 3.3 70B model. Features JWT security, Groq integration, and a responsive masonry grid UI.",
+                    codeLink: "https://github.com/VishwasPG12/Lumen"
+                  },
+                  {
+                    title: "Resume Ranker",
+                    tags: ["Python", "Streamlit", "scikit-learn"],
+                    description: "An AI-powered screening tool built with Python, Streamlit, and scikit-learn. It uses TF-IDF vectorization to rank resumes against job descriptions.",
+                    codeLink: "https://github.com/VishwasPG12/Resume_Ranker",
+                  },
+                  {
+                    title: "SecureQRFileShare",
+                    tags: ["Python", "Streamlit", "PyCryptodome", "QR Code"],
+                    description: "A cybersecurity tool built with Python, Streamlit, and PyCryptodome. It implements AES-256 encryption and a unique offline QR-based key exchange for high-security file transfers.",
+                    codeLink: "https://github.com/VishwasPG12/SecureQRFileShare",
+                  },
+                  {
+                    title: "Link Me",
+                    tags: ["Android Studio", "Java"],
+                    description: "A streamlined Android application developed in Java and Android Studio designed to centralize social links and websites with a focus on clean layout navigation.",
+                    codeLink: "#",
+                  },
+                  {
+                    title: "EduRural",
+                    tags: ["Android Studio", "Supabase", "SQLite"],
+                    description: "A low-latency Android learning app developed using Java and Android Studio, integrated with Supabase and SQLite. The app enables rural students to access study materials and an NCERT-trained chatbot, even in low-internet conditions.",
+                    codeLink: "https://github.com/VishwasPG12/EduRural",
+                  },
+                ].map((project, index, arr) => {
+                  const isLastOddItem = arr.length % 2 !== 0 && index === arr.length - 1;
+
+                  return (
+                    <div
+                      key={project.title}
+                      className={`
+            flex w-full 
+            ${isLastOddItem ? "md:col-span-2 justify-center" : "justify-center"}
+          `}
+                    >
+                      <div className="w-full max-w-xl">
+                        <ProjectCard darkMode={darkMode} {...project} />
                       </div>
-                    );
-                  })}
-                </div>
+                    </div>
+                  );
+                })}
               </div>
-            </section>
+            </div>
+          </section>
 
 
           <section className="space-y-3 pb-0 text-center">
@@ -249,7 +248,7 @@ export default function App() {
               Contact
             </h2>
 
-            
+
             <div>
               <a
                 href={`mailto:${profile.email}?subject=Portfolio%20Inquiry&body=Hi%20Vishwas,%0A%0AI%20came%20across%20your%20portfolio...`}
@@ -261,7 +260,7 @@ export default function App() {
               </a>
             </div>
 
-            
+
             <div>
               <a
                 href="tel:+919633091802"
@@ -273,7 +272,7 @@ export default function App() {
               </a>
             </div>
 
-            
+
             <p className={`${darkMode ? "text-gray-300" : "text-gray-700"} text-sm`}>
               {profile.location}
             </p>
@@ -287,9 +286,8 @@ export default function App() {
 
         <footer className="mt-10 pb-13 text-center transition-colors duration-500">
           <p
-            className={`text-xs ${
-              darkMode ? "text-gray-500" : "text-gray-600"
-            }`}
+            className={`text-xs ${darkMode ? "text-gray-500" : "text-gray-600"
+              }`}
           >
             &copy; {new Date().getFullYear()}. Vishwas P G. All rights reserved.
           </p>
@@ -305,11 +303,10 @@ function ProjectCard({ title, description, codeLink, darkMode }) {
   return (
     <div
       className={`rounded-2xl p-6 flex flex-col justify-between border transition-all duration-300 h-full
-      ${
-        darkMode
+      ${darkMode
           ? "bg-black/40 border-gray-800 hover:border-purple-500/40"
           : "bg-white border-gray-300 hover:border-purple-600/40"
-      }`}
+        }`}
     >
       <div>
         <h3
@@ -332,11 +329,10 @@ function ProjectCard({ title, description, codeLink, darkMode }) {
         target="_blank"
         rel="noreferrer"
         className={`w-fit inline-flex items-center gap-2 px-4 py-2 rounded-lg text-sm transition
-        ${
-          darkMode
+        ${darkMode
             ? "bg-gray-900 text-white hover:bg-gray-800"
             : "bg-gray-200 text-gray-900 hover:bg-gray-300"
-        }`}
+          }`}
       >
         <Github size={14} /> Code
       </a>
@@ -352,11 +348,10 @@ function SocialIcon({ icon, link, darkMode }) {
       href={link}
       target="_blank"
       rel="noreferrer"
-      className={`p-3 border rounded-full transition-all duration-300 ${
-        darkMode
+      className={`p-3 border rounded-full transition-all duration-300 ${darkMode
           ? "border-gray-800 text-gray-500 hover:border-purple-400 hover:text-purple-400 hover:bg-purple-500/10"
           : "border-gray-300 text-gray-700 hover:border-purple-600 hover:text-purple-600 hover:bg-purple-200/20"
-      }`}
+        }`}
     >
       {icon}
     </a>
