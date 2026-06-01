@@ -147,7 +147,7 @@ export default function App() {
                   <p className={`${darkMode ? "text-gray-300" : "text-gray-600"} font-medium mb-1`}>
                     Programming
                   </p>
-                  <p>Python, Java, C</p>
+                  <p>Python, Java, SQL, C</p>
                 </div>
 
 
@@ -191,35 +191,35 @@ export default function App() {
               <div className="grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-12">
                 {[
                   {
-                    title: "Lumen – Knowledge Vault",
-                    tags: ["React", "Node.js", "Groq AI", "MongoDB", "Tailwind CSS"],
-                    description: "An AI-driven 'second brain' that automates web link archiving and information distillation using the Llama 3.3 70B model. Features JWT security, Groq integration, and a responsive masonry grid UI.",
-                    codeLink: "https://github.com/VishwasPG12/Lumen"
+                    "title": "Veesho – AI E-Commerce Platform",
+                    "tags": ["React", "Node.js", "MongoDB", "Groq AI", "Axios"],
+                    "description": "A full-stack marketplace featuring dynamic admin metrics and Groq AI (Llama 3.3) automated product copywriting. Implemented role-based dual-layer session guarding and a live PDF tax invoice engine with dynamic CGST/SGST splitting and tracking QR codes.",
+                    "codeLink": "https://github.com/VishwasPG12/e-commerce"
                   },
                   {
-                    title: "Resume Ranker",
-                    tags: ["Python", "Streamlit", "scikit-learn"],
-                    description: "An AI-powered screening tool built with Python, Streamlit, and scikit-learn. It uses TF-IDF vectorization to rank resumes against job descriptions.",
-                    codeLink: "https://github.com/VishwasPG12/Resume_Ranker",
+                    "title": "Lumen – Knowledge Vault",
+                    "tags": ["React", "Node.js", "Groq AI", "MongoDB", "Tailwind CSS"],
+                    "description": "An AI-driven 'second brain' that automates web link archiving and information distillation using the Llama 3.3 70B model. Features JWT security, Groq integration, and a responsive masonry grid UI.",
+                    "codeLink": "https://github.com/VishwasPG12/Lumen"
                   },
                   {
-                    title: "SecureQRFileShare",
-                    tags: ["Python", "Streamlit", "PyCryptodome", "QR Code"],
-                    description: "A cybersecurity tool built with Python, Streamlit, and PyCryptodome. It implements AES-256 encryption and a unique offline QR-based key exchange for high-security file transfers.",
-                    codeLink: "https://github.com/VishwasPG12/SecureQRFileShare",
+                    "title": "Resume Ranker",
+                    "tags": ["Python", "Streamlit", "scikit-learn"],
+                    "description": "An AI-powered screening tool built with Python, Streamlit, and scikit-learn. It uses TF-IDF vectorization to rank resumes against job descriptions.",
+                    "codeLink": "https://github.com/VishwasPG12/Resume_Ranker"
                   },
                   {
-                    title: "Link Me",
-                    tags: ["Android Studio", "Java"],
-                    description: "A streamlined Android application developed in Java and Android Studio designed to centralize social links and websites with a focus on clean layout navigation.",
-                    codeLink: "#",
+                    "title": "SecureQRFileShare",
+                    "tags": ["Python", "Streamlit", "PyCryptodome", "QR Code"],
+                    "description": "A cybersecurity tool built with Python, Streamlit, and PyCryptodome. It implements AES-256 encryption and a unique offline QR-based key exchange for high-security file transfers.",
+                    "codeLink": "https://github.com/VishwasPG12/SecureQRFileShare"
                   },
                   {
-                    title: "EduRural",
-                    tags: ["Android Studio", "Supabase", "SQLite"],
-                    description: "A low-latency Android learning app developed using Java and Android Studio, integrated with Supabase and SQLite. The app enables rural students to access study materials and an NCERT-trained chatbot, even in low-internet conditions.",
-                    codeLink: "https://github.com/VishwasPG12/EduRural",
-                  },
+                    "title": "EduRural",
+                    "tags": ["Android Studio", "Supabase", "SQLite"],
+                    "description": "A low-latency Android learning app developed using Java and Android Studio, integrated with Supabase and SQLite. The app enables rural students to access study materials and an NCERT-trained chatbot, even in low-internet conditions.",
+                    "codeLink": "https://github.com/VishwasPG12/EduRural"
+                  }
                 ].map((project, index, arr) => {
                   const isLastOddItem = arr.length % 2 !== 0 && index === arr.length - 1;
 
@@ -349,8 +349,8 @@ function SocialIcon({ icon, link, darkMode }) {
       target="_blank"
       rel="noreferrer"
       className={`p-3 border rounded-full transition-all duration-300 ${darkMode
-          ? "border-gray-800 text-gray-500 hover:border-purple-400 hover:text-purple-400 hover:bg-purple-500/10"
-          : "border-gray-300 text-gray-700 hover:border-purple-600 hover:text-purple-600 hover:bg-purple-200/20"
+        ? "border-gray-800 text-gray-500 hover:border-purple-400 hover:text-purple-400 hover:bg-purple-500/10"
+        : "border-gray-300 text-gray-700 hover:border-purple-600 hover:text-purple-600 hover:bg-purple-200/20"
         }`}
     >
       {icon}
