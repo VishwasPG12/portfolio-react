@@ -71,7 +71,7 @@ export default function App() {
           <div className="hidden md:flex gap-3 items-center justify-self-end">
             <SocialIcon icon={<Github size={18} />} link="https://github.com/VishwasPG12" darkMode={darkMode} />
             <SocialIcon icon={<Linkedin size={18} />} link="https://linkedin.com/in/vishwas-p-g-36749925a" darkMode={darkMode} />
-            <SocialIcon icon={<Instagram size={18} />} link="https://instagram.com/vishwaspg_" darkMode={darkMode} />
+            {/* <SocialIcon icon={<Instagram size={18} />} link="https://instagram.com/vishwaspg_" darkMode={darkMode} /> */}
             <SocialIcon icon={<Globe size={18} />} link="#" darkMode={darkMode} />
             <SocialIcon icon={<Download size={18} />} link="/vishwas_resume.pdf" darkMode={darkMode} />
             <button onClick={toggleTheme} className={`p-3 border rounded-full transition-all duration-300 cursor-pointer ${darkMode ? "border-gray-800 text-gray-400 hover:border-purple-400 hover:text-purple-400 hover:bg-purple-500/10" : "border-gray-300 text-gray-700 hover:border-purple-600 hover:text-purple-600 hover:bg-purple-200/20"}`}>
@@ -107,7 +107,7 @@ export default function App() {
             <div className="flex gap-4 justify-center items-center">
               <SocialIcon icon={<Github size={20} />} link="https://github.com/VishwasPG12" darkMode={darkMode} />
               <SocialIcon icon={<Linkedin size={20} />} link="https://linkedin.com/in/vishwas-p-g-36749925a" darkMode={darkMode} />
-              <SocialIcon icon={<Instagram size={20} />} link="https://instagram.com/vishwaspg_" darkMode={darkMode} />
+              {/* <SocialIcon icon={<Instagram size={20} />} link="https://instagram.com/vishwaspg_" darkMode={darkMode} /> */}
               <SocialIcon icon={<Globe size={20} />} link="#" darkMode={darkMode} />
               <SocialIcon icon={<Download size={20} />} link="/vishwas_resume.pdf" darkMode={darkMode} />
             </div>
