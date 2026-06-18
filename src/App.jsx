@@ -194,7 +194,7 @@ export default function App() {
               Academic Journey
             </h2>
             
-            <div className="relative border-l-2 border-purple-500/30 ml-4 md:ml-6 space-y-8 md:space-y-12">
+            <div className="w-full space-y-4 md:space-y-6">
               {[
                 {
                   institution: "Saint Joseph Engineering College, Mangalore",
@@ -215,24 +215,23 @@ export default function App() {
                   score: "Percentage: 95.52%"
                 }
               ].map((edu, idx) => (
-                <div key={idx} className="relative pl-6 md:pl-10 group">
-                  <div className={`absolute -left-[13px] top-1 p-1 rounded-full border-2 transition-colors duration-300 ${darkMode ? "bg-black border-purple-500 text-purple-400 group-hover:bg-purple-500 group-hover:text-white" : "bg-white border-purple-600 text-purple-600 group-hover:bg-purple-600 group-hover:text-white"}`}>
-                    <GraduationCap size={14} />
-                  </div>
-                  
+                <div key={idx} className="w-full group">
                   <div className={`p-5 md:p-6 rounded-xl border transition-all duration-300 ${darkMode ? "bg-black/60 border-gray-800 hover:border-purple-500/20" : "bg-gray-50 border-gray-200 hover:border-purple-600/20"}`}>
                     <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-2">
-                      <h3 className={`text-base md:text-lg font-bold ${darkMode ? "text-white" : "text-gray-900"}`}>
-                        {edu.institution}
-                      </h3>
-                      <span className="text-purple-400 text-xs md:text-sm font-semibold whitespace-nowrap">
+                      <div className="flex items-center gap-2">
+                        <GraduationCap size={18} className="text-purple-500 flex-shrink-0" />
+                        <h3 className={`text-base md:text-lg font-bold ${darkMode ? "text-white" : "text-gray-900"}`}>
+                          {edu.institution}
+                        </h3>
+                      </div>
+                      <span className="text-purple-400 text-xs md:text-sm font-semibold whitespace-nowrap sm:pl-0 pl-7">
                         {edu.duration}
                       </span>
                     </div>
-                    <p className={`text-sm md:text-base ${darkMode ? "text-gray-300" : "text-gray-700"} font-medium mb-1`}>
+                    <p className={`text-sm md:text-base pl-7 ${darkMode ? "text-gray-300" : "text-gray-700"} font-medium mb-1`}>
                       {edu.degree}
                     </p>
-                    <p className="text-xs md:text-sm text-gray-500 font-semibold uppercase tracking-wider">
+                    <p className="text-xs md:text-sm pl-7 text-gray-500 font-semibold uppercase tracking-wider">
                       {edu.score}
                     </p>
                   </div>
@@ -355,10 +354,8 @@ export default function App() {
                   href={`mailto:${profile.email}?subject=Portfolio%20Inquiry`}
                   className="flex flex-col items-center gap-2 group cursor-pointer"
                 >
-                  <div className={`p-4 rounded-full border transition-all duration-300 ${darkMode ? "bg-black/40 border-gray-800 text-gray-400 group-hover:border-purple-400 group-hover:text-purple-400 group-hover:bg-purple-500/10" : "bg-gray-50 border-gray-200 text-gray-600 group-hover:border-purple-600 group-hover:text-purple-600 group-hover:bg-purple-200/20"}`}>
-                    <Mail size={24} />
-                  </div>
-                  <span className={`text-xs md:text-sm font-medium transition truncate max-w-[180px] sm:max-w-xs ${darkMode ? "text-gray-400 group-hover:text-purple-400" : "text-gray-600 group-hover:text-purple-600"}`}>
+                  <Mail size={24} className="text-purple-500" />
+                  <span className={`text-xs md:text-sm font-medium transition truncate max-w-[140px] sm:max-w-xs ${darkMode ? "text-gray-400 group-hover:text-purple-400" : "text-gray-600 group-hover:text-purple-600"}`}>
                     {profile.email}
                   </span>
                 </a>
@@ -367,9 +364,7 @@ export default function App() {
                   href="tel:+919633091802"
                   className="flex flex-col items-center gap-2 group cursor-pointer"
                 >
-                  <div className={`p-4 rounded-full border transition-all duration-300 ${darkMode ? "bg-black/40 border-gray-800 text-gray-400 group-hover:border-purple-400 group-hover:text-purple-400 group-hover:bg-purple-500/10" : "bg-gray-50 border-gray-200 text-gray-600 group-hover:border-purple-600 group-hover:text-purple-600 group-hover:bg-purple-200/20"}`}>
-                    <Phone size={24} />
-                  </div>
+                  <Phone size={24} className="text-purple-500" />
                   <span className={`text-xs md:text-sm font-medium transition ${darkMode ? "text-gray-400 group-hover:text-purple-400" : "text-gray-600 group-hover:text-purple-600"}`}>
                     +91 96330 91802
                   </span>
@@ -385,9 +380,7 @@ export default function App() {
                   rel="noreferrer"
                   className="flex flex-col items-center gap-2 group cursor-pointer"
                 >
-                  <div className={`p-4 rounded-full border transition-all duration-300 ${darkMode ? "bg-black/40 border-gray-800 text-gray-400 group-hover:border-purple-400 group-hover:text-purple-400 group-hover:bg-purple-500/10" : "bg-gray-50 border-gray-200 text-gray-600 group-hover:border-purple-600 group-hover:text-purple-600 group-hover:bg-purple-200/20"}`}>
-                    <Github size={24} />
-                  </div>
+                  <Github size={24} className="text-purple-500" />
                   <span className={`text-xs md:text-sm font-semibold transition ${darkMode ? "text-gray-400 group-hover:text-purple-400" : "text-gray-600 group-hover:text-purple-600"}`}>
                     GitHub
                   </span>
@@ -399,9 +392,7 @@ export default function App() {
                   rel="noreferrer"
                   className="flex flex-col items-center gap-2 group cursor-pointer"
                 >
-                  <div className={`p-4 rounded-full border transition-all duration-300 ${darkMode ? "bg-black/40 border-gray-800 text-gray-400 group-hover:border-purple-400 group-hover:text-purple-400 group-hover:bg-purple-500/10" : "bg-gray-50 border-gray-200 text-gray-600 group-hover:border-purple-600 group-hover:text-purple-600 group-hover:bg-purple-200/20"}`}>
-                    <Linkedin size={24} />
-                  </div>
+                  <Linkedin size={24} className="text-purple-500" />
                   <span className={`text-xs md:text-sm font-semibold transition ${darkMode ? "text-gray-400 group-hover:text-purple-400" : "text-gray-600 group-hover:text-purple-600"}`}>
                     LinkedIn
                   </span>
@@ -413,9 +404,7 @@ export default function App() {
                   rel="noreferrer"
                   className="flex flex-col items-center gap-2 group cursor-pointer"
                 >
-                  <div className={`p-4 rounded-full border transition-all duration-300 ${darkMode ? "bg-black/40 border-gray-800 text-gray-400 group-hover:border-purple-400 group-hover:text-purple-400 group-hover:bg-purple-500/10" : "bg-gray-50 border-gray-200 text-gray-600 group-hover:border-purple-600 group-hover:text-purple-600 group-hover:bg-purple-200/20"}`}>
-                    <Instagram size={24} />
-                  </div>
+                  <Instagram size={24} className="text-purple-500" />
                   <span className={`text-xs md:text-sm font-semibold transition ${darkMode ? "text-gray-400 group-hover:text-purple-400" : "text-gray-600 group-hover:text-purple-600"}`}>
                     Instagram
                   </span>
