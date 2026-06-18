@@ -433,7 +433,7 @@ export default function App() {
 
           <footer className="absolute bottom-6 left-0 right-0 text-center">
             <p className={`text-xs ${darkMode ? "text-gray-600" : "text-gray-400"}`}>
-              &copy; {new Date().getFullYear()} {profile.name}. Handcrafted with React & Tailwind.
+              &copy; {new Date().getFullYear()} {profile.name}.
             </p>
           </footer>
         </section>
