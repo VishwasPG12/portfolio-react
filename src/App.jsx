@@ -22,8 +22,15 @@ export default function App() {
   const toggleTheme = () => setDarkMode(!darkMode);
 
   return (
-    <div className={`${darkMode ? "bg-black text-gray-400" : "bg-white text-gray-800"} min-h-screen font-sans transition-colors duration-500`}>
+    <div className={`${darkMode ? "bg-black text-gray-400" : "bg-white text-gray-800"} min-h-screen font-sans transition-colors duration-500 relative`}>
 
+      <div className="bubble-bg">
+      <div className={`bubble ${darkMode ? "bg-white" : "bg-purple-700"}`}></div>
+      <div className={`bubble ${darkMode ? "bg-purple-500" : "bg-gray-700"}`}></div>
+      <div className={`bubble ${darkMode ? "bg-white" : "bg-purple-300"}`}></div>
+      <div className={`bubble ${darkMode ? "bg-purple-700" : "bg-gray-700"}`}></div>
+      <div className={`bubble ${darkMode ? "bg-white" : "bg-purple-900"}`}></div>
+    </div>
 
       <header className={`${darkMode ? "bg-black/80 border-gray-800" : "bg-white/80 border-gray-300"} fixed top-0 left-0 right-0 z-50 backdrop-blur border-b transition-colors duration-500`}>
         <div className="max-w-8xl mx-auto flex items-center justify-between px-6 py-4">
@@ -69,7 +76,7 @@ export default function App() {
       </header>
 
 
-      <main className="pt-32 px-6 transition-colors duration-500">
+      <main className="relative z-10 pt-32 px-6 transition-colors duration-500">
 
 
         <div className="max-w-7xl mx-auto space-y-14">
