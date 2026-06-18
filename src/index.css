@@ -8,7 +8,6 @@ body {
   padding: 0;
   overflow-x: hidden;
   overscroll-behavior: none;
-  /* Step-by-step snapping configuration */
   scroll-snap-type: y mandatory;
   scroll-behavior: smooth;
 }
@@ -45,7 +44,6 @@ body {
   100% { transform: translateY(-120vh) scale(1.2); opacity: 0; }
 }
 
-/* Ensure each screen component respects snapping rules */
 section.portfolio-page {
   scroll-snap-align: start;
   scroll-snap-stop: always;
