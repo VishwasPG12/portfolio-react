@@ -33,18 +33,18 @@ export default function App() {
     <div className={`${darkMode ? "bg-black text-gray-300" : "bg-white text-gray-800"} min-h-screen font-sans transition-colors duration-500 relative`}>
       
       <div className="bubble-bg">
-        <div className={`bubble ${darkMode ? "bg-white" : "bg-purple-700"}`}></div>
-        <div className={`bubble ${darkMode ? "bg-purple-500" : "bg-gray-700"}`}></div>
-        <div className={`bubble ${darkMode ? "bg-white" : "bg-purple-300"}`}></div>
-        <div className={`bubble ${darkMode ? "bg-purple-700" : "bg-gray-700"}`}></div>
-        <div className={`bubble ${darkMode ? "bg-white" : "bg-purple-900"}`}></div>
+        <div className={`bubble ${darkMode ? "bg-white" : "bg-blue-700"}`}></div>
+        <div className={`bubble ${darkMode ? "bg-blue-500" : "bg-gray-700"}`}></div>
+        <div className={`bubble ${darkMode ? "bg-white" : "bg-blue-300"}`}></div>
+        <div className={`bubble ${darkMode ? "bg-blue-700" : "bg-gray-700"}`}></div>
+        <div className={`bubble ${darkMode ? "bg-white" : "bg-blue-900"}`}></div>
       </div>
 
       <header className={`${darkMode ? "bg-black/80 border-gray-800" : "bg-white/80 border-gray-300"} fixed top-0 left-0 right-0 z-50 backdrop-blur border-b transition-colors duration-500`}>
         <div className="max-w-8xl mx-auto grid grid-cols-2 md:grid-cols-3 items-center px-6 py-4">
           
           <div className="justify-self-start">
-            <p className={`${darkMode ? "text-purple-400" : "text-purple-600"} text-xs font-bold uppercase tracking-wider`}>
+            <p className={`${darkMode ? "text-blue-400" : "text-blue-600"} text-xs font-bold uppercase tracking-wider`}>
               Local Time
             </p>
             <p className={`${darkMode ? "text-white" : "text-gray-900"} text-sm font-medium`}>
@@ -59,22 +59,22 @@ export default function App() {
           </div>
 
           <nav className="hidden md:flex items-center justify-center gap-5 lg:gap-7 text-xs lg:text-sm font-medium justify-self-center whitespace-nowrap">
-            <button onClick={() => scrollToSection("welcome")} className="hover:text-purple-500 transition cursor-pointer">Home</button>
-            <button onClick={() => scrollToSection("about")} className="hover:text-purple-500 transition cursor-pointer">About</button>
-            <button onClick={() => scrollToSection("techstack")} className="hover:text-purple-500 transition cursor-pointer">Skills</button>
-            <button onClick={() => scrollToSection("education")} className="hover:text-purple-500 transition cursor-pointer">Education</button>
-            <button onClick={() => scrollToSection("experience")} className="hover:text-purple-500 transition cursor-pointer">Experience</button>
-            <button onClick={() => scrollToSection("projects")} className="hover:text-purple-500 transition cursor-pointer">Projects</button>
-            <button onClick={() => scrollToSection("contact")} className="hover:text-purple-500 transition cursor-pointer">Contact</button>
+            <button onClick={() => scrollToSection("welcome")} className="hover:text-blue-500 transition cursor-pointer">Home</button>
+            <button onClick={() => scrollToSection("about")} className="hover:text-blue-500 transition cursor-pointer">About</button>
+            <button onClick={() => scrollToSection("techstack")} className="hover:text-blue-500 transition cursor-pointer">Skills</button>
+            <button onClick={() => scrollToSection("education")} className="hover:text-blue-500 transition cursor-pointer">Education</button>
+            <button onClick={() => scrollToSection("experience")} className="hover:text-blue-500 transition cursor-pointer">Experience</button>
+            <button onClick={() => scrollToSection("projects")} className="hover:text-blue-500 transition cursor-pointer">Projects</button>
+            <button onClick={() => scrollToSection("contact")} className="hover:text-blue-500 transition cursor-pointer">Contact</button>
           </nav>
 
           <div className="hidden md:flex gap-3 items-center justify-self-end">
             <SocialIcon icon={<Github size={18} />} link="https://github.com/VishwasPG12" darkMode={darkMode} />
             <SocialIcon icon={<Linkedin size={18} />} link="https://linkedin.com/in/vishwas-p-g-36749925a" darkMode={darkMode} />
-            {/* <SocialIcon icon={<Instagram size={18} />} link="https://instagram.com/vishwaspg_" darkMode={darkMode} /> */}
-            {/* <SocialIcon icon={<Globe size={18} />} link="#" darkMode={darkMode} /> */}
+            <SocialIcon icon={<Instagram size={18} />} link="https://instagram.com/vishwaspg_" darkMode={darkMode} />
+            <SocialIcon icon={<Globe size={18} />} link="#" darkMode={darkMode} />
             <SocialIcon icon={<Download size={18} />} link="/vishwas_resume.pdf" darkMode={darkMode} />
-            <button onClick={toggleTheme} className={`p-3 border rounded-full transition-all duration-300 cursor-pointer ${darkMode ? "border-gray-800 text-gray-400 hover:border-purple-400 hover:text-purple-400 hover:bg-purple-500/10" : "border-gray-300 text-gray-700 hover:border-purple-600 hover:text-purple-600 hover:bg-purple-200/20"}`}>
+            <button onClick={toggleTheme} className={`p-3 border rounded-full transition-all duration-300 cursor-pointer ${darkMode ? "border-gray-400 text-gray-400 hover:border-blue-400 hover:text-blue-400 hover:bg-blue-500/10" : "border-gray-300 text-gray-700 hover:border-blue-600 hover:text-blue-600 hover:bg-blue-200/20"}`}>
               {darkMode ? <Sun size={18} /> : <Moon size={18} />}
             </button>
           </div>
@@ -107,8 +107,8 @@ export default function App() {
             <div className="flex gap-4 justify-center items-center">
               <SocialIcon icon={<Github size={20} />} link="https://github.com/VishwasPG12" darkMode={darkMode} />
               <SocialIcon icon={<Linkedin size={20} />} link="https://linkedin.com/in/vishwas-p-g-36749925a" darkMode={darkMode} />
-              {/* <SocialIcon icon={<Instagram size={20} />} link="https://instagram.com/vishwaspg_" darkMode={darkMode} /> */}
-              {/* <SocialIcon icon={<Globe size={20} />} link="#" darkMode={darkMode} /> */}
+              <SocialIcon icon={<Instagram size={20} />} link="https://instagram.com/vishwaspg_" darkMode={darkMode} />
+              <SocialIcon icon={<Globe size={20} />} link="#" darkMode={darkMode} />
               <SocialIcon icon={<Download size={20} />} link="/vishwas_resume.pdf" darkMode={darkMode} />
             </div>
             <p className="text-center text-xs text-gray-500">© {new Date().getFullYear()} Vishwas P G</p>
@@ -120,8 +120,8 @@ export default function App() {
         
         <section id="welcome" className="portfolio-page min-h-screen w-full flex flex-col items-center justify-center text-center px-6">
           <div className="relative group mb-6">
-            <div className="absolute -inset-1 bg-gradient-to-r from-purple-500 to-purple-700 rounded-full blur-md opacity-40 group-hover:opacity-70 transition duration-500"></div>
-            <div className="relative w-40 h-40 md:w-48 md:h-48 rounded-full overflow-hidden border-2 border-purple-500/30">
+            <div className="absolute -inset-1 bg-gradient-to-r from-blue-500 to-blue-700 rounded-full blur-md opacity-40 group-hover:opacity-70 transition duration-500"></div>
+            <div className="relative w-40 h-40 md:w-48 md:h-48 rounded-full overflow-hidden border-2 border-blue-500/30">
               <img
                 src="/profile2.png"
                 alt="Profile"
@@ -131,12 +131,12 @@ export default function App() {
           </div>
 
           <div className="space-y-4 max-w-3xl">
-            <span className={`${darkMode ? "text-purple-400" : "text-purple-600"} text-xs md:text-sm uppercase tracking-widest block font-bold`}>
+            <span className={`${darkMode ? "text-blue-400" : "text-blue-600"} text-xs md:text-sm uppercase tracking-widest block font-bold`}>
               Welcome
             </span>
             <h1 className={`${darkMode ? "text-white" : "text-gray-900"} text-4xl md:text-5xl lg:text-6xl font-bold tracking-tight leading-none`}>
               Hi, I'm{" "}
-              <span className="bg-gradient-to-r from-purple-400 to-purple-600 bg-clip-text text-transparent">
+              <span className="bg-gradient-to-r from-blue-400 to-blue-600 bg-clip-text text-transparent">
                 {profile.name}
               </span>
             </h1>
@@ -151,12 +151,12 @@ export default function App() {
 
         <section id="about" className="portfolio-page min-h-screen w-full flex flex-col items-center justify-center px-6">
           <div className="max-w-3xl text-center space-y-6">
-            <h2 className="text-purple-400 text-xs md:text-sm font-bold uppercase tracking-wider">
+            <h2 className="text-blue-400 text-xs md:text-sm font-bold uppercase tracking-wider">
               About Me
             </h2>
             <p className={`${darkMode ? "text-gray-200" : "text-gray-700"} text-lg md:text-xl lg:text-2xl font-normal leading-relaxed`}>
               I'm a Computer Science student at{" "}
-              <span className={`font-semibold ${darkMode ? "text-purple-400" : "text-purple-600"}`}>
+              <span className={`font-semibold ${darkMode ? "text-blue-400" : "text-blue-600"}`}>
                 {profile.college}
               </span>
               , passionate about building efficient and user-friendly web applications. I thrive on exploring modern technologies, tackling complex challenges, and delivering solutions that are both practical and elegant.
@@ -166,7 +166,7 @@ export default function App() {
 
         <section id="techstack" className="portfolio-page min-h-screen w-full flex flex-col items-center justify-center px-6">
           <div className="max-w-4xl w-full space-y-8">
-            <h2 className="text-purple-400 text-xs md:text-sm font-bold uppercase tracking-wider text-center">
+            <h2 className="text-blue-400 text-xs md:text-sm font-bold uppercase tracking-wider text-center">
               My Tech Stack
             </h2>
             
@@ -178,7 +178,7 @@ export default function App() {
                 { title: "Tools", tech: "VS Code, Git/GitHub, Android Studio, Figma, Canva" }
               ].map((item) => (
                 <div key={item.title} className={`p-6 rounded-xl border ${darkMode ? "bg-black/60 border-gray-800" : "bg-gray-50 border-gray-200"}`}>
-                  <p className={`${darkMode ? "text-purple-400" : "text-purple-600"} font-bold text-base md:text-lg mb-2`}>
+                  <p className={`${darkMode ? "text-blue-400" : "text-blue-600"} font-bold text-base md:text-lg mb-2`}>
                     {item.title}
                   </p>
                   <p className={`${darkMode ? "text-gray-200" : "text-gray-700"} text-sm md:text-base font-medium`}>{item.tech}</p>
@@ -190,7 +190,7 @@ export default function App() {
 
         <section id="education" className="portfolio-page min-h-screen w-full flex flex-col items-center justify-center px-6 py-16 md:py-0">
           <div className="max-w-4xl w-full space-y-8">
-            <h2 className="text-purple-400 text-xs md:text-sm font-bold uppercase tracking-wider text-center">
+            <h2 className="text-blue-400 text-xs md:text-sm font-bold uppercase tracking-wider text-center">
               Academic Journey
             </h2>
             
@@ -216,15 +216,15 @@ export default function App() {
                 }
               ].map((edu, idx) => (
                 <div key={idx} className="w-full group">
-                  <div className={`p-5 md:p-6 rounded-xl border transition-all duration-300 ${darkMode ? "bg-black/60 border-gray-800 hover:border-purple-500/20" : "bg-gray-50 border-gray-200 hover:border-purple-600/20"}`}>
+                  <div className={`p-5 md:p-6 rounded-xl border transition-all duration-300 ${darkMode ? "bg-black/60 border-gray-800 hover:border-blue-500/20" : "bg-gray-50 border-gray-200 hover:border-blue-600/20"}`}>
                     <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-2">
                       <div className="flex items-center gap-2">
-                        <GraduationCap size={18} className="text-purple-500 flex-shrink-0" />
+                        <GraduationCap size={18} className="text-blue-500 flex-shrink-0" />
                         <h3 className={`text-base md:text-lg font-bold ${darkMode ? "text-white" : "text-gray-900"}`}>
                           {edu.institution}
                         </h3>
                       </div>
-                      <span className="text-purple-400 text-xs md:text-sm font-semibold whitespace-nowrap sm:pl-0 pl-7">
+                      <span className="text-blue-400 text-xs md:text-sm font-semibold whitespace-nowrap sm:pl-0 pl-7">
                         {edu.duration}
                       </span>
                     </div>
@@ -243,21 +243,21 @@ export default function App() {
 
         <section id="experience" className="portfolio-page min-h-screen w-full flex flex-col items-center justify-center px-6">
           <div className="max-w-4xl w-full space-y-8">
-            <h2 className="text-purple-400 text-xs md:text-sm font-bold uppercase tracking-wider text-center">
+            <h2 className="text-blue-400 text-xs md:text-sm font-bold uppercase tracking-wider text-center">
               Internship Experience
             </h2>
             
-            <div className={`p-6 md:p-10 rounded-2xl border transition-all duration-300 ${darkMode ? "bg-black/60 border-gray-800 hover:border-purple-500/20" : "bg-gray-50 border-gray-200 hover:border-purple-600/20"}`}>
+            <div className={`p-6 md:p-10 rounded-2xl border transition-all duration-300 ${darkMode ? "bg-black/60 border-gray-800 hover:border-blue-500/20" : "bg-gray-50 border-gray-200 hover:border-blue-600/20"}`}>
               <div className="flex flex-col md:flex-row md:items-center justify-between gap-4 border-b pb-4 mb-6 border-gray-700/20">
                 <div className="flex items-center gap-3">
-                  <div className="p-3 bg-purple-500/10 text-purple-400 rounded-xl">
+                  <div className="p-3 bg-blue-500/10 text-blue-400 rounded-xl">
                     <Briefcase size={24} />
                   </div>
                   <div>
                     <h3 className={`text-xl md:text-2xl font-bold ${darkMode ? "text-white" : "text-gray-900"}`}>
                       Dregal i Pvt. Ltd.
                     </h3>
-                    <p className="text-purple-400 text-sm md:text-base font-medium">Full-Stack Web Development Intern</p>
+                    <p className="text-blue-400 text-sm md:text-base font-medium">Full-Stack Web Development Intern</p>
                   </div>
                 </div>
                 <div className="md:text-right">
@@ -268,10 +268,10 @@ export default function App() {
 
               <ul className={`space-y-4 text-sm md:text-base leading-relaxed list-disc pl-5 ${darkMode ? "text-gray-300" : "text-gray-600"}`}>
                 <li>
-                  Developed a <span className="text-purple-400 font-medium">MERN stack</span> e-commerce platform with persistent architecture, secure user authentication, Razorpay payments, and Cloudinary media hosting.
+                  Developed a <span className="text-blue-400 font-medium">MERN stack</span> e-commerce platform with persistent architecture, secure user authentication, Razorpay payments, and Cloudinary media hosting.
                 </li>
                 <li>
-                  Implemented automated post-purchase workflows generating GST-compliant PDF invoices via <span className="text-purple-400 font-medium">Brevo</span> and utilized <span className="text-purple-400 font-medium">Groq AI</span> inside an Admin Dashboard.
+                  Implemented automated post-purchase workflows generating GST-compliant PDF invoices via <span className="text-blue-400 font-medium">Brevo</span> and utilized <span className="text-blue-400 font-medium">Groq AI</span> inside an Admin Dashboard.
                 </li>
               </ul>
             </div>
@@ -280,7 +280,7 @@ export default function App() {
 
         <section id="projects" className="portfolio-page min-h-screen w-full flex flex-col items-center justify-center px-4 overflow-y-auto py-20 lg:py-0">
           <div className="max-w-6xl w-full space-y-6">
-            <h2 className="text-purple-400 text-xs md:text-sm font-bold uppercase tracking-wider text-center">
+            <h2 className="text-blue-400 text-xs md:text-sm font-bold uppercase tracking-wider text-center">
               Featured Engineering Projects
             </h2>
 
@@ -332,7 +332,7 @@ export default function App() {
                 href="https://github.com/VishwasPG12" 
                 target="_blank" 
                 rel="noreferrer"
-                className={`inline-flex items-center gap-2 px-5 py-2.5 rounded-xl border text-sm font-semibold tracking-wide transition-all duration-300 cursor-pointer ${darkMode ? "bg-black border-gray-800 text-purple-400 hover:border-purple-400 hover:text-white hover:bg-purple-500/10" : "bg-white border-gray-300 text-purple-600 hover:border-purple-600 hover:bg-purple-50/50"}`}
+                className={`inline-flex items-center gap-2 px-5 py-2.5 rounded-xl border text-sm font-semibold tracking-wide transition-all duration-300 cursor-pointer ${darkMode ? "bg-black border-gray-800 text-blue-400 hover:border-blue-400 hover:text-white hover:bg-blue-500/10" : "bg-white border-gray-300 text-blue-600 hover:border-blue-600 hover:bg-blue-550/50"}`}
               >
                 View All Projects on GitHub <ExternalLink size={14} />
               </a>
@@ -342,7 +342,7 @@ export default function App() {
 
         <section id="contact" className="portfolio-page min-h-screen w-full flex flex-col items-center justify-center text-center px-6 relative">
           <div className="space-y-12 max-w-3xl w-full z-10">
-            <h2 className="text-purple-400 text-xs md:text-sm font-bold uppercase tracking-wider">
+            <h2 className="text-blue-400 text-xs md:text-sm font-bold uppercase tracking-wider">
               Contact
             </h2>
             
@@ -354,8 +354,8 @@ export default function App() {
                   href={`mailto:${profile.email}?subject=Portfolio%20Inquiry`}
                   className="flex flex-col items-center gap-2 group cursor-pointer"
                 >
-                  <Mail size={24} className="text-purple-500" />
-                  <span className={`text-xs md:text-sm font-medium transition truncate max-w-[140px] sm:max-w-xs ${darkMode ? "text-gray-400 group-hover:text-purple-400" : "text-gray-600 group-hover:text-purple-600"}`}>
+                  <Mail size={24} className="text-blue-500" />
+                  <span className={`text-xs md:text-sm font-medium transition truncate max-w-[140px] sm:max-w-xs ${darkMode ? "text-gray-400 group-hover:text-blue-400" : "text-gray-600 group-hover:text-blue-600"}`}>
                     {profile.email}
                   </span>
                 </a>
@@ -364,8 +364,8 @@ export default function App() {
                   href="tel:+919633091802"
                   className="flex flex-col items-center gap-2 group cursor-pointer"
                 >
-                  <Phone size={24} className="text-purple-500" />
-                  <span className={`text-xs md:text-sm font-medium transition ${darkMode ? "text-gray-400 group-hover:text-purple-400" : "text-gray-600 group-hover:text-purple-600"}`}>
+                  <Phone size={24} className="text-blue-500" />
+                  <span className={`text-xs md:text-sm font-medium transition ${darkMode ? "text-gray-400 group-hover:text-blue-400" : "text-gray-600 group-hover:text-blue-600"}`}>
                     +91 96330 91802
                   </span>
                 </a>
@@ -380,8 +380,8 @@ export default function App() {
                   rel="noreferrer"
                   className="flex flex-col items-center gap-2 group cursor-pointer"
                 >
-                  <Github size={24} className="text-purple-500" />
-                  <span className={`text-xs md:text-sm font-semibold transition ${darkMode ? "text-gray-400 group-hover:text-purple-400" : "text-gray-600 group-hover:text-purple-600"}`}>
+                  <Github size={24} className="text-blue-500" />
+                  <span className={`text-xs md:text-sm font-semibold transition ${darkMode ? "text-gray-400 group-hover:text-blue-400" : "text-gray-600 group-hover:text-blue-600"}`}>
                     GitHub
                   </span>
                 </a>
@@ -392,8 +392,8 @@ export default function App() {
                   rel="noreferrer"
                   className="flex flex-col items-center gap-2 group cursor-pointer"
                 >
-                  <Linkedin size={24} className="text-purple-500" />
-                  <span className={`text-xs md:text-sm font-semibold transition ${darkMode ? "text-gray-400 group-hover:text-purple-400" : "text-gray-600 group-hover:text-purple-600"}`}>
+                  <Linkedin size={24} className="text-blue-500" />
+                  <span className={`text-xs md:text-sm font-semibold transition ${darkMode ? "text-gray-400 group-hover:text-blue-400" : "text-gray-600 group-hover:text-blue-600"}`}>
                     LinkedIn
                   </span>
                 </a>
@@ -404,8 +404,8 @@ export default function App() {
                   rel="noreferrer"
                   className="flex flex-col items-center gap-2 group cursor-pointer"
                 >
-                  <Instagram size={24} className="text-purple-500" />
-                  <span className={`text-xs md:text-sm font-semibold transition ${darkMode ? "text-gray-400 group-hover:text-purple-400" : "text-gray-600 group-hover:text-purple-600"}`}>
+                  <Instagram size={24} className="text-blue-500" />
+                  <span className={`text-xs md:text-sm font-semibold transition ${darkMode ? "text-gray-400 group-hover:text-blue-400" : "text-gray-600 group-hover:text-blue-600"}`}>
                     Instagram
                   </span>
                 </a>
@@ -415,7 +415,7 @@ export default function App() {
             </div>
 
             <div className={`flex items-center justify-center gap-2 text-sm tracking-wide pt-4 ${darkMode ? "text-gray-400" : "text-gray-600"}`}>
-              <MapPin size={16} className="text-purple-500" />
+              <MapPin size={16} className="text-blue-500" />
               <span>{profile.location}</span>
             </div>
           </div>
@@ -433,7 +433,7 @@ export default function App() {
 
 function ProjectCard({ title, description, codeLink, tags, darkMode }) {
   return (
-    <div className={`rounded-xl p-5 flex flex-col justify-between border transition-all duration-300 text-left ${darkMode ? "bg-black/60 border-gray-800 hover:border-purple-500/40" : "bg-white border-gray-200 hover:border-purple-600/40"}`}>
+    <div className={`rounded-xl p-5 flex flex-col justify-between border transition-all duration-300 text-left ${darkMode ? "bg-black/60 border-gray-800 hover:border-blue-500/40" : "bg-white border-gray-200 hover:border-blue-600/40"}`}>
       <div>
         <h3 className={`text-base md:text-lg font-bold mb-1 ${darkMode ? "text-white" : "text-gray-900"}`}>
           {title}
@@ -441,7 +441,7 @@ function ProjectCard({ title, description, codeLink, tags, darkMode }) {
         
         <div className="flex flex-wrap gap-1.5 mb-3">
           {tags && tags.map(tag => (
-            <span key={tag} className={`text-[10px] px-2 py-0.5 rounded-md font-medium ${darkMode ? "bg-gray-900 text-purple-300" : "bg-purple-50 text-purple-600"}`}>
+            <span key={tag} className={`text-[10px] px-2 py-0.5 rounded-md font-medium ${darkMode ? "bg-gray-900 text-blue-300" : "bg-blue-50 text-blue-600"}`}>
               {tag}
             </span>
           ))}
@@ -470,7 +470,7 @@ function SocialIcon({ icon, link, darkMode }) {
       href={link}
       target="_blank"
       rel="noreferrer"
-      className={`p-2.5 border rounded-full transition-all duration-300 cursor-pointer ${darkMode ? "border-gray-800 text-gray-400 hover:border-purple-400 hover:text-purple-400 hover:bg-purple-500/10" : "border-gray-300 text-gray-600 hover:border-purple-600 hover:text-purple-600 hover:bg-purple-200/20"}`}
+      className={`p-2.5 border rounded-full transition-all duration-300 cursor-pointer ${darkMode ? "border-gray-800 text-gray-400 hover:border-blue-400 hover:text-blue-400 hover:bg-blue-500/10" : "border-gray-300 text-gray-600 hover:border-blue-600 hover:text-blue-600 hover:bg-blue-200/20"}`}
     >
       {icon}
     </a>
